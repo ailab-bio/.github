@@ -8,6 +8,6 @@ Welcome to our team GitHub page! Here are some useful links:
 
 AIME members only, check out:
 - [Tutorials](https://github.com/ailab-bio/tutorials/tree/main) for various research-related questions, and
-- [Templates](https://github.com/ailab-bio/tutorials/tree/main) for papers, posters, plots, style guides, etc.
+- [Templates](https://github.com/ailab-bio/templates/tree/main) for papers, posters, plots, style guides, etc.
 
 Everyone: check out our pinned repositories below!
